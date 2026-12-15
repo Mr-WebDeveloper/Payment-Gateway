@@ -15,7 +15,7 @@ const orderSchema = new mongoose.Schema({
     ],
     totalAmount: {
         type: Number,
-        required: trusted,
+        required: true,
 
     },
     currency: {

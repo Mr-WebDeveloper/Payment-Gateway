@@ -1,7 +1,7 @@
 import crypto from 'crypto';
-import { Payment } from '../Model/paymentModel';
-import { razorpay } from '../razorpay';
-import { Key } from '../config';
+import { Payment } from '../Model/paymentModel.js';
+import { razorpay } from '../razorpay.js';
+import { Key } from '../config.js';
 
 
 export const createPayment = async (req, res) => {

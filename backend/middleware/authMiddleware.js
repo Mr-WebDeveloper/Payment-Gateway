@@ -1,5 +1,5 @@
 import jwt from 'jsonwebtoken';
-import { Key } from '../config';
+import { Key } from '../config.js';
 
 export const authenticateUser = async (req, res, next) => {
     try {

@@ -1,4 +1,4 @@
-import { Product } from "../Model/productModel";
+import { Product } from "../Model/productModel.js";
 
 export const createProduct = async (req, res) => {
     try {
